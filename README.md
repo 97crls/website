@@ -28,6 +28,15 @@ python3 -m http.server 8097
 # open http://localhost:8097
 ```
 
+On Windows without python:
+
+```sh
+powershell -ExecutionPolicy Bypass -File tools\serve.ps1
+```
+
+Don't preview by double-clicking `index.html`. Browsers won't load the robot model
+from a `file://` page, so the build animation falls back to a photo.
+
 ## Deploy
 
 Upload the folder to any static host (GitHub Pages, Netlify, Cloudflare Pages).

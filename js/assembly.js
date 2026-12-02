@@ -77,7 +77,7 @@ async function init(section) {
   scene.add(ground);
 
   // faint CAD-style floor grid
-  const grid = new THREE.GridHelper(3, 30, 0x3a3a44, 0x24242b);
+  const grid = new THREE.GridHelper(3, 30, 0x3d4d75, 0x26345a);
   grid.material.transparent = true;
   grid.material.opacity = 0.35;
   grid.position.y = 0.0005;
