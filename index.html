@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/photos/team-award-photo.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0d">
+<meta name="theme-color" content="#f5eedc">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -281,6 +281,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
 <script src="js/site.js"></script>
-<script type="module" src="js/assembly.js"></script>
+<!-- if the module can't load (offline, or the page was opened as a file), show the photo instead of an empty stage -->
+<script type="module" src="js/assembly.js" onerror="document.querySelector('.assembly').classList.add('no-webgl')"></script>
 </body>
 </html>
