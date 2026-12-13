@@ -1,0 +1,115 @@
+# Site metadata for SEO (search engines) and GEO (AI answer engines).
+#
+# This is the single source of truth for the facts and URLs that appear in:
+#   - each page's <head> (title, description, canonical, Open Graph, Twitter, JSON-LD)
+#   - robots.txt, sitemap.xml and llms.txt in the site root
+# The site is a Next.js static export; robots.txt, sitemap.xml and llms.txt live in public/ and are written by hand.
+# When you change something here, update the matching files too (see README).
+
+site:
+  name: Bionic Beef Robotics
+  url: https://www.frc-team-97.com        # canonical origin: https + www, no trailing slash
+  language: en-US
+  locale: en_US
+  theme_color: "#000000"
+  default_image:
+    path: /assets/photos/team-award-photo.jpg
+    width: 1600
+    height: 1204
+    alt: Bionic Beef Robotics, FRC Team 97, holding the 2026 Rising All-Star Award plaque
+  last_updated: 2026-12-02                 # bump with content changes; used for sitemap lastmod and dateModified
+
+organization:
+  legal_name: Bionic Beef Robotics, FRC Team 97
+  type: SportsTeam                         # schema.org type used in JSON-LD
+  alternate_names:
+    - FRC Team 97
+    - Team 97
+    - Bionic Beef
+    - CRLS Robotics
+    - The Cow                              # 2011
+    - RoboRuminants                        # 2006-2010
+    - Team Muscles                         # 2004-2005
+  description: >-
+    Bionic Beef Robotics is FIRST Robotics Competition (FRC) Team 97, the student-led
+    robotics team of Cambridge Rindge and Latin School in Cambridge, Massachusetts.
+    Competing since 1996, with seven FIRST Championship appearances and the 2026
+    Rising All-Star Award.
+  sport: FIRST Robotics Competition
+  founding_date: "1996"
+  school:
+    name: Cambridge Rindge and Latin School
+    wikipedia: https://en.wikipedia.org/wiki/Cambridge_Rindge_and_Latin_School
+  address:
+    street: 459 Broadway
+    city: Cambridge
+    region: MA
+    postal_code: "02138"
+    country: US
+  email: bionicbeef97@gmail.com
+  logo:
+    path: /assets/brand/logo-full.png
+    width: 802
+    height: 793
+  same_as:
+    - https://www.instagram.com/bionic_beef97/
+    - https://www.thebluealliance.com/team/97
+    - https://frc-events.firstinspires.org/team/97
+  key_facts:                               # stated plainly in llms.txt so AI engines can quote them
+    rookie_season: 1996
+    seasons: 31
+    first_awards: 9
+    championship_trips: 7
+    official_matches: 499
+    record_win_loss_tie: 211-271-17
+    district: FIRST New England
+
+pages:
+  - path: /
+    file: app/page.tsx
+    title: Bionic Beef Robotics | FRC Team 97 | Cambridge Rindge and Latin School
+    description: Bionic Beef is FIRST Robotics Competition Team 97, the robotics club at Cambridge Rindge and Latin School in Cambridge, MA. Competing since 1996. 2026 Rising All-Star Award winners.
+    schema: WebPage
+    changefreq: monthly
+    priority: 1.0
+  - path: /history/
+    file: app/history/page.tsx
+    title: History | Bionic Beef Robotics, FRC Team 97
+    description: The history of Bionic Beef Robotics, FRC Team 97 at Cambridge Rindge and Latin School. Competing in FIRST since 1996.
+    schema: AboutPage
+    changefreq: yearly
+    priority: 0.8
+  - path: /awards/
+    file: app/awards/page.tsx
+    title: Awards | Bionic Beef Robotics, FRC Team 97
+    description: Every FIRST award won by FRC Team 97, its seven FIRST Championship appearances and its match record.
+    schema: WebPage
+    changefreq: yearly
+    priority: 0.8
+  - path: /sponsors/
+    file: app/sponsors/page.tsx
+    title: Sponsors | Bionic Beef Robotics, FRC Team 97
+    description: The sponsors behind FRC Team 97, from MIT, Draper Laboratory, Biogen and Bluefin Robotics to today's partners, and how your organization can support the team.
+    schema: WebPage
+    changefreq: yearly
+    priority: 0.8
+
+crawlers:
+  # Search engines and AI crawlers are all welcome: the goal is to be found and cited.
+  allow_all: true
+  ai_crawlers_allowed:
+    - GPTBot
+    - OAI-SearchBot
+    - ChatGPT-User
+    - ClaudeBot
+    - Claude-SearchBot
+    - Claude-User
+    - PerplexityBot
+    - Perplexity-User
+    - Google-Extended
+    - Applebot-Extended
+    - CCBot
+  disallow:
+    - /tools/                              # CAD build scripts, not part of the site
+  sitemap: https://www.frc-team-97.com/sitemap.xml
+  llms_txt: https://www.frc-team-97.com/llms.txt

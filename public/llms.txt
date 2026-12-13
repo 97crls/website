@@ -1,0 +1,34 @@
+# Bionic Beef Robotics (FRC Team 97)
+
+> Bionic Beef Robotics is FIRST Robotics Competition (FRC) Team 97, the student-led robotics team of Cambridge Rindge and Latin School (CRLS), the public high school in Cambridge, Massachusetts. The team has competed every season since its 1996 rookie year, has made seven FIRST Championship appearances, and won the Rising All-Star Award at the 2026 NE District North Shore Event.
+
+## Key facts
+
+- Team number: 97 (FIRST Robotics Competition)
+- Name: Bionic Beef Robotics (since 2012). Earlier names: Team Muscles (2004), RoboRuminants (2006), The Cow (2011)
+- School: Cambridge Rindge and Latin School, 459 Broadway, Cambridge, MA 02138, USA. The team works out of the Rindge School of Technical Arts shop.
+- District: FIRST New England
+- Rookie season: 1996 (31 seasons through 2026)
+- FIRST Championship appearances: 7 (1996, 1998, 1999, 2000, 2003 Archimedes, 2004 Newton, 2007 Curie)
+- FIRST awards: 9
+- Official matches 2000-2026: 499, with a 211-271-17 win-loss-tie record
+- 2026 season (REBUILT): Rising All-Star Award at NE District North Shore; season-best 308-point alliance score at NE District WPI
+- 2025 season (REEFSCAPE): robot "Patrick Ewing"; District Event Finalist at URI (Alliance 2)
+- Earlier awards: Judges' Award (Greater Boston, 2018), Creativity Award (SE Mass, 2018), District Event Finalist (UMass Dartmouth, 2015), Regional Finalist (Boston, 2008), Judges' Award (New England Regional, 2001), Regional Finalist and Best Play of the Day (Mid-Atlantic Regional, 1999)
+- Subteams: Mechanical, Electrical, Programming (Java), Strategy & Operations
+- Joining: open to any CRLS student in any grade; no experience required
+- Contact: bionicbeef97@gmail.com, Instagram @bionic_beef97
+- Current sponsors: Cambridge Public Schools, Grillo's Pickles
+
+## Pages
+
+- [Home](https://www.frc-team-97.com/): overview, key stats and past sponsors (MIT, MIT Mechanical Engineering, Draper Laboratory, Biogen, Bluefin Robotics)
+- [History](https://www.frc-team-97.com/history/): team history from 1996, name changes, milestones, stats and the 2011-2014 photo archive
+- [Awards](https://www.frc-team-97.com/awards/): all 9 FIRST awards, the 7 FIRST Championship appearances and the match record
+- [Sponsors](https://www.frc-team-97.com/sponsors/): current and memorable past sponsors, and how to become one
+
+## External records
+
+- [FIRST Events: Team 97](https://frc-events.firstinspires.org/team/97): official match results
+- [The Blue Alliance: Team 97](https://www.thebluealliance.com/team/97): results and awards history
+- [Instagram: @bionic_beef97](https://www.instagram.com/bionic_beef97/)
