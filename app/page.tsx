@@ -99,7 +99,7 @@ export default function Home() {
           <img
             src="/assets/photos/team-award-photo.jpg"
             alt="Bionic Beef holding the 2026 Rising All-Star Award plaque"
-            className="w-full rounded-lg object-cover grayscale"
+            className="w-full rounded-lg object-cover"
           />
         </div>
       </section>

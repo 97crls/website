@@ -21,7 +21,7 @@ export default function AwardsPage() {
         <img
           src="/assets/photos/rising-all-star-award.jpg"
           alt="The 2026 Rising All-Star Award plaque and trophy"
-          className="w-full rounded-lg object-cover grayscale"
+          className="w-full rounded-lg object-cover"
         />
         <div>
           <p className="font-mono text-xs tracking-[0.18em] text-muted-foreground uppercase sm:text-sm">

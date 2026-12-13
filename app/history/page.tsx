@@ -46,7 +46,7 @@ export default function HistoryPage() {
         <img
           src="/assets/photos/robot-cart-shirts.jpg"
           alt="Two students in Team 97 shirts standing behind the robot on its cart"
-          className="w-full rounded-lg object-cover grayscale"
+          className="w-full rounded-lg object-cover"
         />
       </section>
 
@@ -89,7 +89,7 @@ export default function HistoryPage() {
                   src={p.src}
                   alt={p.alt}
                   loading="lazy"
-                  className="aspect-video w-full rounded-lg object-cover grayscale transition duration-500 hover:grayscale-0"
+                  className="aspect-video w-full rounded-lg object-cover"
                 />
                 <figcaption className="mt-2 text-sm">
                   <span className="font-display">{p.year}</span>{" "}

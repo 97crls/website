@@ -71,7 +71,7 @@ export default function SponsorsPage() {
             src="/assets/photos/archive/2012-sponsor-panel.jpg"
             alt="Draper Laboratory, Friends of CRLS and Vecna logos mounted on the 2012 robot"
             loading="lazy"
-            className="w-full max-w-3xl rounded-lg object-cover grayscale"
+            className="w-full max-w-3xl rounded-lg object-cover"
           />
           <figcaption className="mt-2 text-sm text-muted-foreground">
             Sponsor logos on the 2012 robot at the Boston Regional.
